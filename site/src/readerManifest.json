@@ -1,0 +1,359 @@
+{
+  "articles": [
+    {
+      "section": "Adding Interactivity",
+      "title": "Рендеринг и применение изменений",
+      "path": "/learn/render-and-commit",
+      "sandpacks": 3,
+      "code_blocks": 7,
+      "slug": "render-and-commit",
+      "prose_chars": 7600,
+      "englishTitle": "Render and Commit",
+      "translationReady": true
+    },
+    {
+      "section": "Adding Interactivity",
+      "title": "Состояние как снимок",
+      "path": "/learn/state-as-a-snapshot",
+      "sandpacks": 7,
+      "code_blocks": 21,
+      "slug": "state-as-a-snapshot",
+      "prose_chars": 9593,
+      "englishTitle": "State as a Snapshot",
+      "translationReady": true
+    },
+    {
+      "section": "Adding Interactivity",
+      "title": "Постановка серии обновлений состояния в очередь",
+      "path": "/learn/queueing-a-series-of-state-updates",
+      "sandpacks": 8,
+      "code_blocks": 20,
+      "slug": "queueing-a-series-of-state-updates",
+      "prose_chars": 10637,
+      "englishTitle": "Queueing a Series of State Updates",
+      "translationReady": true
+    },
+    {
+      "section": "Adding Interactivity",
+      "title": "Обновление объектов в состоянии",
+      "path": "/learn/updating-objects-in-state",
+      "sandpacks": 13,
+      "code_blocks": 57,
+      "slug": "updating-objects-in-state",
+      "prose_chars": 15326,
+      "englishTitle": "Updating Objects in State",
+      "translationReady": true
+    },
+    {
+      "section": "Adding Interactivity",
+      "title": "Обновление массивов в состоянии",
+      "path": "/learn/updating-arrays-in-state",
+      "sandpacks": 19,
+      "code_blocks": 54,
+      "slug": "updating-arrays-in-state",
+      "prose_chars": 14949,
+      "englishTitle": "Updating Arrays in State",
+      "translationReady": true
+    },
+    {
+      "section": "Managing State",
+      "title": "Управление состоянием",
+      "path": "/learn/managing-state",
+      "sandpacks": 9,
+      "code_blocks": 30,
+      "slug": "managing-state",
+      "prose_chars": 8656,
+      "englishTitle": "Managing State",
+      "translationReady": true
+    },
+    {
+      "section": "Managing State",
+      "title": "Реакция на ввод с помощью состояния",
+      "path": "/learn/reacting-to-input-with-state",
+      "sandpacks": 14,
+      "code_blocks": 36,
+      "slug": "reacting-to-input-with-state",
+      "prose_chars": 17432,
+      "englishTitle": "Reacting to Input with State",
+      "translationReady": true
+    },
+    {
+      "section": "Managing State",
+      "title": "Выбор структуры состояния",
+      "path": "/learn/choosing-the-state-structure",
+      "sandpacks": 22,
+      "code_blocks": 66,
+      "slug": "choosing-the-state-structure",
+      "prose_chars": 18135,
+      "englishTitle": "Choosing the State Structure",
+      "translationReady": true
+    },
+    {
+      "section": "Managing State",
+      "title": "Совместное использование состояния между компонентами",
+      "path": "/learn/sharing-state-between-components",
+      "sandpacks": 7,
+      "code_blocks": 18,
+      "slug": "sharing-state-between-components",
+      "prose_chars": 11240,
+      "englishTitle": "Sharing State Between Components",
+      "translationReady": true
+    },
+    {
+      "section": "Managing State",
+      "title": "Сохранение и сброс состояния",
+      "path": "/learn/preserving-and-resetting-state",
+      "sandpacks": 24,
+      "code_blocks": 60,
+      "slug": "preserving-and-resetting-state",
+      "prose_chars": 25351,
+      "englishTitle": "Preserving and Resetting State",
+      "translationReady": true
+    },
+    {
+      "section": "Managing State",
+      "title": "Извлечение логики состояния в редьюсер",
+      "path": "/learn/extracting-state-logic-into-a-reducer",
+      "sandpacks": 14,
+      "code_blocks": 88,
+      "slug": "extracting-state-logic-into-a-reducer",
+      "prose_chars": 18732,
+      "englishTitle": "Extracting State Logic into a Reducer",
+      "translationReady": true
+    },
+    {
+      "section": "Managing State",
+      "title": "Глубокая передача данных с помощью контекста",
+      "path": "/learn/passing-data-deeply-with-context",
+      "sandpacks": 9,
+      "code_blocks": 54,
+      "slug": "passing-data-deeply-with-context",
+      "prose_chars": 16204,
+      "englishTitle": "Passing Data Deeply with Context",
+      "translationReady": true
+    },
+    {
+      "section": "Managing State",
+      "title": "Масштабирование с помощью редьюсера и контекста",
+      "path": "/learn/scaling-up-with-reducer-and-context",
+      "sandpacks": 6,
+      "code_blocks": 40,
+      "slug": "scaling-up-with-reducer-and-context",
+      "prose_chars": 7673,
+      "englishTitle": "Scaling Up with Reducer and Context",
+      "translationReady": true
+    },
+    {
+      "section": "Escape Hatches",
+      "title": "Приёмы выхода за пределы React",
+      "path": "/learn/escape-hatches",
+      "sandpacks": 10,
+      "code_blocks": 33,
+      "slug": "escape-hatches",
+      "prose_chars": 11357,
+      "englishTitle": "Escape Hatches",
+      "translationReady": true
+    },
+    {
+      "section": "Escape Hatches",
+      "title": "Обращение к значениям с помощью ref",
+      "path": "/learn/referencing-values-with-refs",
+      "sandpacks": 13,
+      "code_blocks": 21,
+      "slug": "referencing-values-with-refs",
+      "prose_chars": 14607,
+      "englishTitle": "Referencing Values with Refs",
+      "translationReady": true
+    },
+    {
+      "section": "Escape Hatches",
+      "title": "Манипулирование DOM с помощью ref",
+      "path": "/learn/manipulating-the-dom-with-refs",
+      "sandpacks": 16,
+      "code_blocks": 42,
+      "slug": "manipulating-the-dom-with-refs",
+      "prose_chars": 16366,
+      "englishTitle": "Manipulating the DOM with Refs",
+      "translationReady": true
+    },
+    {
+      "section": "Escape Hatches",
+      "title": "Синхронизация с помощью эффектов",
+      "path": "/learn/synchronizing-with-effects",
+      "sandpacks": 16,
+      "code_blocks": 71,
+      "slug": "synchronizing-with-effects",
+      "prose_chars": 41872,
+      "englishTitle": "Synchronizing with Effects",
+      "translationReady": true
+    },
+    {
+      "section": "Escape Hatches",
+      "title": "Возможно, вам не нужен эффект",
+      "path": "/learn/you-might-not-need-an-effect",
+      "sandpacks": 9,
+      "code_blocks": 59,
+      "slug": "you-might-not-need-an-effect",
+      "prose_chars": 33433,
+      "englishTitle": "You Might Not Need an Effect",
+      "translationReady": true
+    },
+    {
+      "section": "Escape Hatches",
+      "title": "Жизненный цикл реактивных эффектов",
+      "path": "/learn/lifecycle-of-reactive-effects",
+      "sandpacks": 18,
+      "code_blocks": 72,
+      "slug": "lifecycle-of-reactive-effects",
+      "prose_chars": 34745,
+      "englishTitle": "Lifecycle of Reactive Effects",
+      "translationReady": true
+    },
+    {
+      "section": "Escape Hatches",
+      "title": "Отделение событий от эффектов",
+      "path": "/learn/separating-events-from-effects",
+      "sandpacks": 14,
+      "code_blocks": 67,
+      "slug": "separating-events-from-effects",
+      "prose_chars": 23801,
+      "englishTitle": "Separating Events from Effects",
+      "translationReady": true
+    },
+    {
+      "section": "Escape Hatches",
+      "title": "Удаление зависимостей эффектов",
+      "path": "/learn/removing-effect-dependencies",
+      "sandpacks": 15,
+      "code_blocks": 88,
+      "slug": "removing-effect-dependencies",
+      "prose_chars": 31909,
+      "englishTitle": "Removing Effect Dependencies",
+      "translationReady": true
+    },
+    {
+      "section": "Escape Hatches",
+      "title": "Повторное использование логики с пользовательскими хуками",
+      "path": "/learn/reusing-logic-with-custom-hooks",
+      "sandpacks": 25,
+      "code_blocks": 103,
+      "slug": "reusing-logic-with-custom-hooks",
+      "prose_chars": 29238,
+      "englishTitle": "Reusing Logic with Custom Hooks",
+      "translationReady": true
+    }
+  ],
+  "originalNavigation": {
+    "title": "React Learn / English",
+    "path": "/learn",
+    "routes": [
+      {
+        "title": "Оглавление",
+        "path": "/learn"
+      },
+      {
+        "title": "Добавление интерактивности",
+        "hasSectionHeader": true,
+        "sectionHeader": "Добавление интерактивности"
+      },
+      {
+        "title": "Render and Commit",
+        "path": "/original/learn/render-and-commit"
+      },
+      {
+        "title": "State as a Snapshot",
+        "path": "/original/learn/state-as-a-snapshot"
+      },
+      {
+        "title": "Queueing a Series of State Updates",
+        "path": "/original/learn/queueing-a-series-of-state-updates"
+      },
+      {
+        "title": "Updating Objects in State",
+        "path": "/original/learn/updating-objects-in-state"
+      },
+      {
+        "title": "Updating Arrays in State",
+        "path": "/original/learn/updating-arrays-in-state"
+      },
+      {
+        "title": "Управление состоянием",
+        "hasSectionHeader": true,
+        "sectionHeader": "Управление состоянием"
+      },
+      {
+        "title": "Managing State",
+        "path": "/original/learn/managing-state"
+      },
+      {
+        "title": "Reacting to Input with State",
+        "path": "/original/learn/reacting-to-input-with-state"
+      },
+      {
+        "title": "Choosing the State Structure",
+        "path": "/original/learn/choosing-the-state-structure"
+      },
+      {
+        "title": "Sharing State Between Components",
+        "path": "/original/learn/sharing-state-between-components"
+      },
+      {
+        "title": "Preserving and Resetting State",
+        "path": "/original/learn/preserving-and-resetting-state"
+      },
+      {
+        "title": "Extracting State Logic into a Reducer",
+        "path": "/original/learn/extracting-state-logic-into-a-reducer"
+      },
+      {
+        "title": "Passing Data Deeply with Context",
+        "path": "/original/learn/passing-data-deeply-with-context"
+      },
+      {
+        "title": "Scaling Up with Reducer and Context",
+        "path": "/original/learn/scaling-up-with-reducer-and-context"
+      },
+      {
+        "title": "Выход за пределы React",
+        "hasSectionHeader": true,
+        "sectionHeader": "Выход за пределы React"
+      },
+      {
+        "title": "Escape Hatches",
+        "path": "/original/learn/escape-hatches"
+      },
+      {
+        "title": "Referencing Values with Refs",
+        "path": "/original/learn/referencing-values-with-refs"
+      },
+      {
+        "title": "Manipulating the DOM with Refs",
+        "path": "/original/learn/manipulating-the-dom-with-refs"
+      },
+      {
+        "title": "Synchronizing with Effects",
+        "path": "/original/learn/synchronizing-with-effects"
+      },
+      {
+        "title": "You Might Not Need an Effect",
+        "path": "/original/learn/you-might-not-need-an-effect"
+      },
+      {
+        "title": "Lifecycle of Reactive Effects",
+        "path": "/original/learn/lifecycle-of-reactive-effects"
+      },
+      {
+        "title": "Separating Events from Effects",
+        "path": "/original/learn/separating-events-from-effects"
+      },
+      {
+        "title": "Removing Effect Dependencies",
+        "path": "/original/learn/removing-effect-dependencies"
+      },
+      {
+        "title": "Reusing Logic with Custom Hooks",
+        "path": "/original/learn/reusing-logic-with-custom-hooks"
+      }
+    ]
+  }
+}

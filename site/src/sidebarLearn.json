@@ -1,0 +1,113 @@
+{
+  "title": "React Learn / RU",
+  "path": "/learn",
+  "routes": [
+    {
+      "title": "Оглавление",
+      "path": "/learn"
+    },
+    {
+      "title": "Добавление интерактивности",
+      "hasSectionHeader": true,
+      "sectionHeader": "Добавление интерактивности"
+    },
+    {
+      "title": "Рендеринг и применение изменений",
+      "path": "/learn/render-and-commit"
+    },
+    {
+      "title": "Состояние как снимок",
+      "path": "/learn/state-as-a-snapshot"
+    },
+    {
+      "title": "Постановка серии обновлений состояния в очередь",
+      "path": "/learn/queueing-a-series-of-state-updates"
+    },
+    {
+      "title": "Обновление объектов в состоянии",
+      "path": "/learn/updating-objects-in-state"
+    },
+    {
+      "title": "Обновление массивов в состоянии",
+      "path": "/learn/updating-arrays-in-state"
+    },
+    {
+      "title": "Управление состоянием",
+      "hasSectionHeader": true,
+      "sectionHeader": "Управление состоянием"
+    },
+    {
+      "title": "Управление состоянием",
+      "path": "/learn/managing-state"
+    },
+    {
+      "title": "Реакция на ввод с помощью состояния",
+      "path": "/learn/reacting-to-input-with-state"
+    },
+    {
+      "title": "Выбор структуры состояния",
+      "path": "/learn/choosing-the-state-structure"
+    },
+    {
+      "title": "Совместное использование состояния между компонентами",
+      "path": "/learn/sharing-state-between-components"
+    },
+    {
+      "title": "Сохранение и сброс состояния",
+      "path": "/learn/preserving-and-resetting-state"
+    },
+    {
+      "title": "Извлечение логики состояния в редьюсер",
+      "path": "/learn/extracting-state-logic-into-a-reducer"
+    },
+    {
+      "title": "Глубокая передача данных с помощью контекста",
+      "path": "/learn/passing-data-deeply-with-context"
+    },
+    {
+      "title": "Масштабирование с помощью редьюсера и контекста",
+      "path": "/learn/scaling-up-with-reducer-and-context"
+    },
+    {
+      "title": "Выход за пределы React",
+      "hasSectionHeader": true,
+      "sectionHeader": "Выход за пределы React"
+    },
+    {
+      "title": "Приёмы выхода за пределы React",
+      "path": "/learn/escape-hatches"
+    },
+    {
+      "title": "Обращение к значениям с помощью ref",
+      "path": "/learn/referencing-values-with-refs"
+    },
+    {
+      "title": "Манипулирование DOM с помощью ref",
+      "path": "/learn/manipulating-the-dom-with-refs"
+    },
+    {
+      "title": "Синхронизация с помощью эффектов",
+      "path": "/learn/synchronizing-with-effects"
+    },
+    {
+      "title": "Возможно, вам не нужен эффект",
+      "path": "/learn/you-might-not-need-an-effect"
+    },
+    {
+      "title": "Жизненный цикл реактивных эффектов",
+      "path": "/learn/lifecycle-of-reactive-effects"
+    },
+    {
+      "title": "Отделение событий от эффектов",
+      "path": "/learn/separating-events-from-effects"
+    },
+    {
+      "title": "Удаление зависимостей эффектов",
+      "path": "/learn/removing-effect-dependencies"
+    },
+    {
+      "title": "Повторное использование логики с пользовательскими хуками",
+      "path": "/learn/reusing-logic-with-custom-hooks"
+    }
+  ]
+}
