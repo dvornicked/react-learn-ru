@@ -13,6 +13,7 @@ import {useEffect, useState} from 'react';
 import type {MouseEvent} from 'react';
 import NextLink from 'next/link';
 import {useRouter} from 'next/router';
+import {readerPath} from 'utils/readerHref';
 import {Logo} from '../../Logo';
 import {Search} from 'components/Search';
 import {SidebarRouteTree} from '../Sidebar';
@@ -37,12 +38,13 @@ export default function TopNav({routeTree, breadcrumbs}: {
 }) {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [showSearch, setShowSearch] = useState(false);
-  const {asPath} = useRouter();
-  const path = asPath.split(/[?#]/)[0];
+  const {asPath, basePath} = useRouter();
+  const path = readerPath(asPath);
   const isOriginal = path.startsWith('/original/');
   const sourcePath = path.replace(/^\/original/, '');
   const article = manifest.articles.find((item) => item.path === sourcePath);
-  const languageHref = isOriginal ? sourcePath : '/original' + sourcePath;
+  const languagePath = isOriginal ? sourcePath : '/original' + sourcePath;
+  const languageHref = basePath + languagePath + (basePath ? '/' : '');
   useEffect(() => setIsMenuOpen(false), [asPath]);
   useEffect(() => {
     if (!isMenuOpen) return;

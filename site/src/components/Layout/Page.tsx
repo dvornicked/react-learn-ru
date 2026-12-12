@@ -12,6 +12,7 @@
 import {Suspense} from 'react';
 import * as React from 'react';
 import {useRouter} from 'next/router';
+import {readerPath} from 'utils/readerHref';
 import {SidebarNav} from './SidebarNav';
 import {Footer} from './Footer';
 import {Toc} from './Toc';
@@ -54,7 +55,7 @@ export function Page({
   languages = null,
 }: PageProps) {
   const {asPath} = useRouter();
-  const cleanedPath = asPath.split(/[\?\#]/)[0];
+  const cleanedPath = readerPath(asPath);
   const {route, nextRoute, prevRoute, breadcrumbs, order} = getRouteMeta(
     cleanedPath,
     routeTree

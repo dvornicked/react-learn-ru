@@ -98,4 +98,14 @@ const nextConfig = {
   },
 };
 
+if (process.env.NEXT_PUBLIC_BASE_PATH !== undefined) {
+  nextConfig.output = 'export';
+  nextConfig.basePath = process.env.NEXT_PUBLIC_BASE_PATH;
+  nextConfig.trailingSlash = true;
+  nextConfig.images = {unoptimized: true};
+  delete nextConfig.rewrites;
+  // Этот маршрут формирует текстовый ответ на сервере.
+  nextConfig.exportPathMap = async ({'/llms.txt': _, ...pages}) => pages;
+}
+
 module.exports = nextConfig;

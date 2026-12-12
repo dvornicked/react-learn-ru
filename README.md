@@ -1,5 +1,7 @@
 # React Learn на русском
 
+[Читать на GitHub Pages](https://dvornicked.github.io/react-learn-ru/) · [Первая глава](https://dvornicked.github.io/react-learn-ru/learn/render-and-commit/)
+
 22 главы React Learn на русском языке с английскими оригиналами, интерактивными примерами и упражнениями. Среди них урок «Извлечение логики состояния в редьюсер».
 
 ## Локальный запуск
@@ -19,6 +21,10 @@ corepack yarn start --hostname 127.0.0.1 --port 8767
 Песочницы Sandpack загружаются из сети. Сайт использует системные шрифты, пока фирменные веб-шрифты не скачаны. Их можно загрузить из папки `site` командой `node scripts/downloadFonts.mjs`.
 
 Русские главы лежат в `site/src/content/learn/`, английские оригиналы — в `site/src/content/original/learn/`.
+
+## Публикация
+
+При обновлении `main` GitHub Actions собирает и публикует сайт. Чтобы повторить сборку после установки зависимостей, выполните в папке `site` команду `NEXT_PUBLIC_BASE_PATH=/react-learn-ru corepack yarn build:pages`. Готовый сайт появится в `site/out/`.
 
 ## Источник
 

@@ -321,6 +321,12 @@ const IllustrationContext = React.createContext<{
   isInBlock: false,
 });
 
+function illustrationSrc(src: string) {
+  const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
+
+  return src.startsWith('/') ? basePath + src : src;
+}
+
 function Illustration({
   caption,
   src,
@@ -340,7 +346,7 @@ function Illustration({
     <div className="relative group before:absolute before:-inset-y-16 before:inset-x-0 my-16 mx-0 2xl:mx-auto max-w-4xl 2xl:max-w-6xl">
       <figure className="my-8 flex justify-center">
         <img
-          src={src}
+          src={illustrationSrc(src)}
           alt={alt}
           style={{maxHeight: 300}}
           className="rounded-lg"
@@ -377,7 +383,7 @@ function IllustrationBlock({
       <div className="bg-white rounded-lg p-4 flex-1 flex xl:p-6 justify-center items-center my-4">
         <img
           className="text-primary"
-          src={info.src}
+          src={illustrationSrc(info.src)}
           alt={info.alt}
           height={info.height}
         />

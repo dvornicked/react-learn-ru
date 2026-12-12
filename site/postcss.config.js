@@ -12,6 +12,7 @@
 module.exports = {
   plugins: {
     tailwindcss: {},
+    [require.resolve('./plugins/postcss-base-path')]: Boolean(process.env.NEXT_PUBLIC_BASE_PATH),
     autoprefixer: {},
     'postcss-flexbugs-fixes': {},
     'postcss-preset-env': {

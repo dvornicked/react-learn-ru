@@ -12,6 +12,8 @@
 import {Html, Head, Main, NextScript} from 'next/document';
 import {siteConfig} from '../siteConfig';
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || '';
+
 const readerFonts = [
   'Optimistic_Text_W_Md',
   'Optimistic_Text_Cyrl_W_Md',
@@ -27,7 +29,7 @@ const MyDocument = () => {
           <link
             key={font}
             rel="preload"
-            href={`/fonts/${font}.woff2`}
+            href={`${basePath}/fonts/${font}.woff2`}
             as="font"
             type="font/woff2"
             crossOrigin="anonymous"
@@ -37,22 +39,22 @@ const MyDocument = () => {
       <link
         rel="apple-touch-icon"
         sizes="180x180"
-        href="/apple-touch-icon.png"
+        href={`${basePath}/apple-touch-icon.png`}
       />
       <link
         rel="icon"
         type="image/png"
         sizes="32x32"
-        href="/favicon-32x32.png"
+        href={`${basePath}/favicon-32x32.png`}
       />
       <link
         rel="icon"
         type="image/png"
         sizes="16x16"
-        href="/favicon-16x16.png"
+        href={`${basePath}/favicon-16x16.png`}
       />
-      <link rel="manifest" href="/site.webmanifest" />
-      <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#404756" />
+      <link rel="manifest" href={`${basePath}/site.webmanifest`} />
+      <link rel="mask-icon" href={`${basePath}/safari-pinned-tab.svg`} color="#404756" />
       <meta name="msapplication-TileColor" content="#2b5797" />
       <meta name="theme-color" content="#23272f" />
       <body className="font-text font-medium antialiased text-lg bg-wash dark:bg-wash-dark text-secondary dark:text-secondary-dark leading-base">

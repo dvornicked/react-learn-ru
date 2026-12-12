@@ -1,5 +1,9 @@
 import manifest from '../readerManifest.json';
 
+export function readerPath(asPath: string): string {
+  return asPath.split(/[?#]/)[0].replace(/\/$/, '') || '/';
+}
+
 export function readerHref(href: string, currentPath: string): string {
   if (!href.startsWith('/')) return href;
   const sourcePath = href.split(/[?#]/)[0];

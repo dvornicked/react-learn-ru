@@ -10,6 +10,7 @@
  */
 
 import Image from 'next/image';
+import {useRouter} from 'next/router';
 
 interface DiagramProps {
   name: string;
@@ -38,12 +39,14 @@ export function Diagram({
   children,
   captionPosition,
 }: DiagramProps) {
+  const {basePath} = useRouter();
+
   return (
     <figure className="flex flex-col px-0 p-0 sm:p-10 first:mt-0 mt-10 sm:mt-0 justify-center items-center">
       {captionPosition === 'top' && <Caption text={children} />}
       <div className="dark-image">
         <Image
-          src={`/images/docs/diagrams/${name}.dark.png`}
+          src={`${basePath}/images/docs/diagrams/${name}.dark.png`}
           alt={alt}
           height={height}
           width={width}
@@ -51,7 +54,7 @@ export function Diagram({
       </div>
       <div className="light-image">
         <Image
-          src={`/images/docs/diagrams/${name}.png`}
+          src={`${basePath}/images/docs/diagrams/${name}.png`}
           alt={alt}
           height={height}
           width={width}

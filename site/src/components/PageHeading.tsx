@@ -16,6 +16,7 @@ import type {RouteTag, RouteItem} from './Layout/getRouteMeta';
 import * as React from 'react';
 import {useState, useEffect} from 'react';
 import {useRouter} from 'next/router';
+import {readerPath} from 'utils/readerHref';
 import {IconCanary} from './Icon/IconCanary';
 import {IconExperimental} from './Icon/IconExperimental';
 import {IconCopy} from './Icon/IconCopy';
@@ -32,7 +33,7 @@ interface PageHeadingProps {
 }
 
 function CopyAsMarkdownButton() {
-  const {asPath} = useRouter();
+  const {asPath, basePath} = useRouter();
   const [copied, setCopied] = useState(false);
 
   useEffect(() => {
@@ -42,8 +43,8 @@ function CopyAsMarkdownButton() {
   }, [copied]);
 
   async function fetchPageBlob() {
-    const cleanPath = asPath.split(/[?#]/)[0];
-    const res = await fetch(cleanPath + '.md');
+    const path = readerPath(asPath);
+    const res = await fetch(basePath + (path === '/' ? '/learn' : path) + '.md');
     if (!res.ok) throw new Error('Failed to fetch');
     const text = await res.text();
     return new Blob([text], {type: 'text/plain'});

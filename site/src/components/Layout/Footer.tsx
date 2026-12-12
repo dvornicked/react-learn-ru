@@ -11,8 +11,8 @@
 
 export function Footer() {
   return <footer className="max-w-7xl mx-auto text-sm text-secondary dark:text-secondary-dark flex flex-col gap-3">
-    <p>Личная библиотека React Learn: 22 статьи по оставшимся задачам Things. Неофициальный перевод с английского.</p>
+    <p>22 статьи React Learn в неофициальном переводе с английского.</p>
     <p>Тексты и иллюстрации © Meta Platforms, Inc. и авторы React. <a className="text-link dark:text-link-dark" href="https://github.com/reactjs/react.dev/blob/main/LICENSE-DOCS.md">CC BY 4.0</a>. Исходные интерактивные примеры React / Sandpack сохранены.</p>
-    <p>Чтение работает локально. Запуск песочниц, внешние изображения и видео внутри примеров требуют интернета.</p>
+    <p>Запуск песочниц, внешние изображения и видео внутри примеров требуют интернета.</p>
   </footer>;
 }
